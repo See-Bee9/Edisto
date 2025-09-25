@@ -1,0 +1,306 @@
+{
+  "imageRequirements": {
+    "description": "Image requirements for Edisto Beach family vacation brochure. Add your image URLs to the 'url' fields, then run the batch download script.",
+    "totalImages": 26,
+    "images": [
+      {
+        "id": "hero-beach",
+        "filename": "hero-edisto-beach.jpeg",
+        "currentPlaceholder": "https://via.placeholder.com/800x400/4a90a4/ffffff?text=Edisto+Beach+Paradise",
+        "description": "Wide panoramic view of Edisto Beach coastline with pristine sand and ocean waves. Should convey peaceful, untouched paradise feeling.",
+        "dimensions": "800x400",
+        "aspectRatio": "2:1",
+        "usedIn": "Hero section - main banner image",
+        "priority": "HIGH",
+        "url": "https://gallery.streamlinevrs.com/units-gallery/00/08/ED/original_164134690.jpeg"
+      },
+      {
+        "id": "spanish-moss-oaks",
+        "filename": "spanish-moss-live-oaks.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x350/2d5a27/ffffff?text=Spanish+Moss+%26+Live+Oaks",
+        "description": "Ancient live oak trees draped with Spanish moss, creating natural canopies. Should show the mystical Old South atmosphere.",
+        "dimensions": "500x350",
+        "aspectRatio": "10:7",
+        "usedIn": "Introduction section - representing Southern charm",
+        "priority": "HIGH",
+        "url": "https://explorebeaufortsc.com/wp-content/uploads/2019/04/oak2.jpg"
+      },
+      {
+        "id": "maritime-forest",
+        "filename": "maritime-forest-path.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/300x200/8b4513/ffffff?text=Maritime+Forest",
+        "description": "Hiking trail or path through maritime forest with tall trees and natural vegetation.",
+        "dimensions": "300x200",
+        "aspectRatio": "3:2",
+        "usedIn": "What Makes Edisto Magical - Edisto Time section",
+        "priority": "MEDIUM",
+        "url": "https://southcarolinalowcountry.com/wp-content/uploads/2019/05/IMG_9431.jpg"
+      },
+      {
+        "id": "pristine-beach",
+        "filename": "pristine-wide-beach.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/300x200/4682b4/ffffff?text=Pristine+Beach",
+        "description": "Wide, empty sandy beach showing the uncommercial nature - no buildings or crowds in sight.",
+        "dimensions": "300x200",
+        "aspectRatio": "3:2",
+        "usedIn": "What Makes Edisto Magical - Uncommercial Paradise section",
+        "priority": "MEDIUM",
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/a1/31/98/beautiful.jpg?w=1200&h=1200&s=1"
+      },
+      {
+        "id": "wraparound-porch",
+        "filename": "southern-porch-charm.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/300x200/20b2aa/ffffff?text=Southern+Charm",
+        "description": "Traditional Southern wraparound porch with rocking chairs, representing authentic hospitality and relaxation.",
+        "dimensions": "300x200",
+        "aspectRatio": "3:2",
+        "usedIn": "What Makes Edisto Magical - Southern Charm section",
+        "priority": "MEDIUM",
+        "url": "https://decorhint.com/wp-content/uploads/2025/08/8-Georgia-Wraparound-Porches-Made-For-Rocking-Chairs-1.jpg"
+      },
+      {
+        "id": "boneyard-beach",
+        "filename": "botany-bay-boneyard-beach.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x400/228b22/ffffff?text=Botany+Bay+Boneyard+Beach",
+        "description": "Botany Bay's famous Boneyard Beach with bleached driftwood trees creating otherworldly landscape, perfect for photography.",
+        "dimensions": "500x400",
+        "aspectRatio": "5:4",
+        "usedIn": "Nature Lovers section - showcasing Botany Bay",
+        "priority": "HIGH",
+        "url": "https://mediaim.expedia.com/destination/2/4ed5249d67ada9790611e3070d3becf4.jpg"
+      },
+      {
+        "id": "sea-turtle-nesting",
+        "filename": "sea-turtle-beach-nesting.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x200/006400/ffffff?text=Sea+Turtle+on+Beach",
+        "description": "Loggerhead sea turtle on beach during nesting season, showing wildlife conservation aspect.",
+        "dimensions": "500x200",
+        "aspectRatio": "5:2",
+        "usedIn": "Nature Lovers section - sea turtle walks",
+        "priority": "MEDIUM",
+        "url": "https://www.endlessdistances.com/wp-content/uploads/2021/07/nesting-sea-turtles-in-florida-turtle-walks-1.jpg"
+      },
+      {
+        "id": "deep-sea-fishing",
+        "filename": "deep-sea-fishing-charter.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x300/1e90ff/ffffff?text=Deep+Sea+Fishing",
+        "description": "Deep sea fishing charter boat on ocean with fishing equipment, showing adventure activities.",
+        "dimensions": "500x300",
+        "aspectRatio": "5:3",
+        "usedIn": "Adventure Seekers section",
+        "priority": "MEDIUM",
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/1b/fa/d5/getlstd-property-photo.jpg?w=500&h=500&s=1"
+      },
+      {
+        "id": "monkey-island",
+        "filename": "morgan-island-monkeys.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x200/ff6347/ffffff?text=Monkey+Island+Tour",
+        "description": "Rhesus macaque monkeys on Morgan Island (from safe viewing distance), unique wildlife tour experience.",
+        "dimensions": "500x200",
+        "aspectRatio": "5:2",
+        "usedIn": "Adventure Seekers section - Monkey Island tours",
+        "priority": "MEDIUM",
+        "url": "https://media.timeout.com/images/105646998/image.jpg"
+      },
+      {
+        "id": "historic-church",
+        "filename": "historic-church-1685.webp",
+        "currentPlaceholder": "https://via.placeholder.com/500x300/8b4513/ffffff?text=Historic+Church+1685",
+        "description": "One of America's oldest churches from 1685, showing historic architecture and peaceful grounds.",
+        "dimensions": "500x300",
+        "aspectRatio": "5:3",
+        "usedIn": "Culture & History section",
+        "priority": "MEDIUM",
+        "url": "https://southcarolinalowcountry.com/wp-content/uploads/2021/03/Edisto-Baptist-Jackie-Thompson.jpg.webp"
+      },
+      {
+        "id": "plantation-ruins",
+        "filename": "plantation-ruins-botany-bay.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x200/d2b48c/ffffff?text=Plantation+Ruins",
+        "description": "1800s plantation house ruins at Botany Bay, showing historical significance and preservation.",
+        "dimensions": "500x200",
+        "aspectRatio": "5:2",
+        "usedIn": "Culture & History section",
+        "priority": "MEDIUM",
+        "url": "https://southcarolinalowcountry.com/wp-content/uploads/2019/05/IMG_9523.jpg"
+      },
+      {
+        "id": "beach-sunset",
+        "filename": "spectacular-beach-sunset.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x300/87ceeb/ffffff?text=Beach+Sunset+View",
+        "description": "Spectacular sunset over Edisto Beach, showing the renowned East Coast sunset views.",
+        "dimensions": "500x300",
+        "aspectRatio": "5:3",
+        "usedIn": "Relaxation Seekers section",
+        "priority": "HIGH",
+        "url": "https://s3-media0.fl.yelpcdn.com/bphoto/zXyuY6tGTpxJkzrdfHWcnA/1000s.jpg"
+      },
+      {
+        "id": "rental-porch",
+        "filename": "rental-house-porch.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x200/dda0dd/ffffff?text=Wraparound+Porch",
+        "description": "Wraparound porch of typical Edisto Beach rental house with comfortable seating for morning coffee and evening cocktails.",
+        "dimensions": "500x200",
+        "aspectRatio": "5:2",
+        "usedIn": "Relaxation Seekers section",
+        "priority": "MEDIUM",
+        "url": "https://media.vrbo.com/lodging/34000000/33500000/33492100/33492076/ee2ba202.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
+      },
+      {
+        "id": "fresh-seafood",
+        "filename": "whaleys-seafood-platter.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x300/ff4500/ffffff?text=Fresh+Seafood+Platter",
+        "description": "Fresh seafood platter from Whaley's Famous Restaurant with local catch and generous portions.",
+        "dimensions": "500x300",
+        "aspectRatio": "5:3",
+        "usedIn": "Foodies section",
+        "priority": "MEDIUM",
+        "url": "https://media-cdn.tripadvisor.com/media/photo-m/1280/16/6f/fe/dd/seafood-platter.jpg"
+      },
+      {
+        "id": "key-lime-pie",
+        "filename": "kings-farm-key-lime-pie.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/500x200/ffd700/ffffff?text=Key+Lime+Pie",
+        "description": "Famous key lime pie from Kings Farm Market, showing local culinary specialties.",
+        "dimensions": "500x200",
+        "aspectRatio": "5:2",
+        "usedIn": "Foodies section",
+        "priority": "LOW",
+        "url": "https://cdn.powered-by-nitrosell.com/product_images/33/8100/key-lime-pie.jpg"
+      },
+      {
+        "id": "king-street-shopping",
+        "filename": "charleston-king-street.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/300x200/483d8b/ffffff?text=King+Street+Shopping",
+        "description": "Charleston's King Street shopping district with boutiques and historic architecture.",
+        "dimensions": "300x200",
+        "aspectRatio": "3:2",
+        "usedIn": "Charleston section - Shopping Paradise",
+        "priority": "LOW",
+        "url": ""
+      },
+      {
+        "id": "uss-yorktown",
+        "filename": "patriots-point-yorktown.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/300x200/2f4f4f/ffffff?text=USS+Yorktown",
+        "description": "USS Yorktown aircraft carrier at Patriots Point Naval Museum in Charleston Harbor.",
+        "dimensions": "300x200",
+        "aspectRatio": "3:2",
+        "usedIn": "Charleston section - History & Culture",
+        "priority": "LOW",
+        "url": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcH3r7WeReYLj7uHD8GU5jBu0Z12oinifKu2IjCynW-lNBp1Rqumykjf227gy01ZA1QW0w2eS6K40pByin7s9MH6jdvjYJqRP5OpDk6eEh_KaGv-oahtW5LJnv3SP9VdtpR7GStyEEARzohgHdzHkHd-AY?key=RBmp23BZSBICSIj0mxPR3w"
+      },
+      {
+        "id": "charleston-bbq",
+        "filename": "charleston-bbq-dining.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/300x200/8b0000/ffffff?text=BBQ+%26+Fine+Dining",
+        "description": "Charleston's famous BBQ and fine dining scene, representing the food capital aspect.",
+        "dimensions": "300x200",
+        "aspectRatio": "3:2",
+        "usedIn": "Charleston section - Food Capital",
+        "priority": "LOW",
+        "url": "https://platform.carolinas.eater.com/wp-content/uploads/sites/11/chorus/uploads/chorus_asset/file/25269805/337174269_1435140003688848_7065801508313196616_n.jpg?quality=90&strip=all&crop=0,6.0922063666301,100,87.81558726674"
+      },
+      {
+        "id": "magnolia-plantation",
+        "filename": "magnolia-plantation-gardens.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/400x300/dda0dd/ffffff?text=Magnolia+Plantation+Gardens",
+        "description": "Magnolia Plantation's stunning historic gardens with beautiful landscaping and antebellum architecture.",
+        "dimensions": "400x300",
+        "aspectRatio": "4:3",
+        "usedIn": "Itinerary - Distinguished Ladies section",
+        "priority": "LOW",
+        "url": "https://media-api.xogrp.com/images/6fc33443-69e7-4fd4-945a-fd2543f61be3~sc_675.375?quality=90"
+      },
+      {
+        "id": "instagram-boneyard",
+        "filename": "boneyard-beach-photography.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/400x300/20b2aa/ffffff?text=Boneyard+Beach+Photography",
+        "description": "Boneyard Beach perfect for Instagram photography with dramatic driftwood formations and scenic beauty.",
+        "dimensions": "400x300",
+        "aspectRatio": "4:3",
+        "usedIn": "Itinerary - Young Women section",
+        "priority": "LOW",
+        "url": "https://www.southernliving.com/thmb/mg7NmrFVmSavke6LLrMJlLjZi3A=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1453265103-dc9d6b5c6cb04bcc976a8378c63028ff.jpg"
+      },
+      {
+        "id": "kids-learning-center",
+        "filename": "environmental-learning-center.png",
+        "currentPlaceholder": "https://via.placeholder.com/400x300/32cd32/ffffff?text=Kids+Learning+Center",
+        "description": "Environmental Learning Center with touch tanks, interactive exhibits, and educational programs for children.",
+        "dimensions": "400x300",
+        "aspectRatio": "4:3",
+        "usedIn": "Itinerary - Kids section",
+        "priority": "LOW",
+        "url": "https://www.discoverelc.org/wp-content/uploads/kids-touching-seastar.png"
+      },
+      {
+        "id": "fishing-charter",
+        "filename": "fishing-charter-middle-aged.webp",
+        "currentPlaceholder": "https://via.placeholder.com/300x250/4682b4/ffffff?text=Deep+Sea+Fishing",
+        "description": "Deep sea fishing charter experience suitable for middle-aged adults, showing active relaxation.",
+        "dimensions": "300x250",
+        "aspectRatio": "6:5",
+        "usedIn": "Itinerary - Middle-Aged section",
+        "priority": "LOW",
+        "url": "https://captainexperiences.com/images/landings/schema-saltwater.webp"
+      },
+      {
+        "id": "charleston-harbor-cruise",
+        "filename": "charleston-harbor-sunset.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/250x150/ff6347/ffffff?text=Charleston+Harbor+Cruise",
+        "description": "Charleston harbor sunset cruise with city skyline and peaceful water views.",
+        "dimensions": "250x150",
+        "aspectRatio": "5:3",
+        "usedIn": "Perfect Setup - Day 1 arrival",
+        "priority": "LOW",
+        "url": "https://media.tacdn.com/media/attractions-splice-spp-674x446/0b/1c/0b/bb.jpg"
+      },
+      {
+        "id": "yorktown-tour",
+        "filename": "yorktown-aircraft-carrier.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/250x150/2f4f4f/ffffff?text=USS+Yorktown+Tour",
+        "description": "USS Yorktown aircraft carrier tour showing the massive naval museum experience.",
+        "dimensions": "250x150",
+        "aspectRatio": "5:3",
+        "usedIn": "Perfect Setup - Day 2 Charleston adventure",
+        "priority": "LOW",
+        "url": "https://museumships.us/images/aircraft-carriers/yorktown/yorktown.jpg"
+      },
+      {
+        "id": "relaxation-paradise",
+        "filename": "peaceful-beach-relaxation.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/250x150/87ceeb/ffffff?text=Relaxation+Paradise",
+        "description": "Peaceful beach scene representing pure relaxation and unwinding in paradise.",
+        "dimensions": "250x150",
+        "aspectRatio": "5:3",
+        "usedIn": "Perfect Setup - Day 3+ Edisto bliss",
+        "priority": "LOW",
+        "url": "https://s.yimg.com/ny/api/res/1.2/eBBvFrvSPVqi3y3konHISw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg7Y2Y9d2VicA--/https://media.zenfs.com/en/southern_living_806/44a7e0562e82c62cef4ba68e58062838"
+      },
+      {
+        "id": "family-paradise-cta",
+        "filename": "family-vacation-paradise.jpg",
+        "currentPlaceholder": "https://via.placeholder.com/600x200/4a90a4/ffffff?text=Your+Family+Paradise+Awaits",
+        "description": "Perfect family vacation destination image for call-to-action, showing multiple generations enjoying Edisto Beach together.",
+        "dimensions": "600x200",
+        "aspectRatio": "3:1",
+        "usedIn": "Call to Action section - final banner",
+        "priority": "HIGH",
+        "url": "https://janicejonesphotography.com/wp-content/uploads/sites/10869/2022/02/Janice_Jones_Photography_Charleston_Botany-Bay_Family_Strickland_2021_071-1-1024x683.jpg"
+      }
+    ]
+  },
+  "instructions": {
+    "step1": "Fill in the 'url' field for each image you want to replace",
+    "step2": "Run the download script to fetch all images",
+    "step3": "The script will automatically update the HTML with local paths",
+    "notes": [
+      "Images will be downloaded to ./images/ folder",
+      "Priority HIGH images are most important for the overall impact",
+      "You can leave URLs empty for images you don't have - placeholders will remain",
+      "Recommended image formats: JPG for photos, PNG for graphics with transparency",
+      "Images should be web-optimized (under 500KB each for fast loading)"
+    ]
+  }
+}

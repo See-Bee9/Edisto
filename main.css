@@ -1,0 +1,341 @@
+/* Custom styling for Edisto Beach brochure */
+:root {
+    --edisto-blue: #4a90a4;
+    --edisto-sand: #f5f3f0;
+    --edisto-green: #2d5a27;
+    --edisto-coral: #ff6347;
+}
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.7;
+}
+/* Hero section parallax styling */
+.hero-section {
+    height: 100vh;
+    min-height: 600px;
+    background-image: url('images/hero-edisto-beach.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(74, 144, 164, 0.7) 0%, rgba(45, 90, 39, 0.7) 50%, rgba(74, 144, 164, 0.8) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-section h1 {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    font-family: 'Georgia', serif;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+.hero-section .lead {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+/* Scroll indicator animation */
+.hero-scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: bounce 2s infinite;
+    font-size: 2rem;
+    opacity: 0.8;
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    40% {
+        transform: translateX(-50%) translateY(-10px);
+    }
+    60% {
+        transform: translateX(-50%) translateY(-5px);
+    }
+}
+/* Parallax effect - disable on mobile for performance */
+@media (min-width: 768px) {
+    .hero-section {
+        background-attachment: fixed;
+    }
+}
+/* Mobile hero adjustments */
+@media (max-width: 767px) {
+    .hero-section {
+        height: 80vh;
+        min-height: 500px;
+        background-attachment: scroll;
+    }
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    .hero-section .lead {
+        font-size: 1.3rem;
+    }
+    .hero-scroll-indicator {
+        font-size: 1.5rem;
+        bottom: 20px;
+    }
+}
+/* Image styling and hover effects */
+img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+}
+img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+/* Specific image container styling for consistent layouts */
+.hero-section img {
+    max-height: 400px;
+    object-fit: cover;
+    object-position: center;
+}
+/* Card images - maintain consistent heights */
+.card img {
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+/* Activity section images - flexible but constrained */
+.row .col-md-6 img {
+    object-fit: cover;
+    object-position: center;
+}
+/* Small thumbnail images */
+.col-md-4 img,
+.accordion-body img {
+    max-height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+/* Personality section 2x2 grid layout for desktop */
+@media (min-width: 768px) {
+    .personality-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: 2rem;
+        align-items: start;
+    }
+    .personality-text-top {
+        grid-column: 1;
+        grid-row: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    .personality-image-top {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        align-items: center;
+    }
+    .personality-image-bottom {
+        grid-column: 1;
+        grid-row: 2;
+        display: flex;
+        align-items: center;
+    }
+    .personality-text-bottom {
+        grid-column: 2;
+        grid-row: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    /* Remove Bootstrap column classes on desktop for personality sections */
+    .personality-section .col-md-6 {
+        max-width: none;
+        flex: none;
+    }
+    /* Ensure images in personality sections are properly sized */
+    .personality-section img {
+        width: 150%;
+        height: 375px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 8px;
+        max-width: none;
+    }
+}
+/* Mobile and tablet - keep original layout */
+@media (max-width: 767px) {
+    .personality-section {
+        display: block;
+    }
+    .personality-section .col-md-6 {
+        margin-bottom: 1.5rem;
+    }
+    .personality-text-bottom {
+        margin-top: 0;
+    }
+    .personality-section img {
+        margin-bottom: 1rem;
+        max-height: 200px;
+    }
+}
+/* Ensure images don't break layout on mobile */
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    .hero-section img {
+        max-height: 250px;
+    }
+    .card img {
+        height: 150px;
+    }
+}
+/* Section headers */
+h2 {
+    color: var(--edisto-blue);
+    font-family: 'Georgia', serif;
+    font-weight: 300;
+    position: relative;
+    padding-bottom: 15px;
+}
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--edisto-coral);
+    border-radius: 2px;
+}
+h3 {
+    font-family: 'Georgia', serif;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+/* Custom cards */
+.card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+/* List group customization */
+.list-group-item {
+    border: none;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    background: transparent;
+}
+.list-group-item:last-child {
+    border-bottom: none;
+}
+/* Alert customization */
+.alert-info {
+    background-color: rgba(74, 144, 164, 0.1);
+    border: 1px solid var(--edisto-blue);
+    border-left: 4px solid var(--edisto-blue);
+    color: #0c5460;
+}
+.alert-light {
+    background-color: var(--edisto-sand);
+    border: 1px solid rgba(74, 144, 164, 0.2);
+}
+/* Accordion customization */
+.accordion-button {
+    background-color: var(--edisto-sand);
+    color: var(--edisto-blue);
+    font-weight: 500;
+    box-shadow: none;
+    border: none;
+}
+.accordion-button:not(.collapsed) {
+    background-color: var(--edisto-blue);
+    color: white;
+}
+.accordion-button:focus {
+    box-shadow: none;
+}
+.accordion-body {
+    background-color: #fefefe;
+}
+/* Responsive typography */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    .hero-section .lead {
+        font-size: 1.2rem;
+    }
+    .display-4 {
+        font-size: 2.2rem;
+    }
+}
+/* Background section variations */
+section:nth-child(even) {
+    background-color: var(--edisto-sand);
+}
+/* Icon styling */
+.bi {
+    color: currentColor;
+}
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+/* Enhanced scroll indicator */
+.hero-scroll-indicator {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.hero-scroll-indicator:hover {
+    transform: translateX(-50%) scale(1.2);
+    opacity: 1;
+}
+/* Ensure first content section has proper spacing after hero */
+.hero-section + section {
+    position: relative;
+    z-index: 1;
+    background: white;
+    margin-top: 0;
+}
+/* Custom button styling if needed */
+.btn-primary {
+    background-color: var(--edisto-blue);
+    border-color: var(--edisto-blue);
+}
+.btn-primary:hover {
+    background-color: #3a7a8a;
+    border-color: #3a7a8a;
+}
+/* Print styles for brochure */
+@media print {
+    .hero-section {
+        background: white !important;
+        color: black !important;
+    }
+    .bg-primary {
+        background: white !important;
+        color: black !important;
+    }
+    .text-white {
+        color: black !important;
+    }
+}
